@@ -1,0 +1,12 @@
+.terraform/
+.terragrunt-cache/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+crash.log
+.terraform.tfstate.lock.info
+kubeconfig*
+terraform.tfstate.d/
