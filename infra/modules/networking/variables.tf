@@ -7,7 +7,7 @@ variable "vpc_cidr" {
 }
 
 variable "az_count" {
-    type = string
+    type = number
 }
 
 variable "single_nat_gateway" {
