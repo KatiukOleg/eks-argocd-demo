@@ -7,6 +7,10 @@ variable "account_id" {
   }
 }
 
+variable "project" {
+    type = string
+}
+
 variable "region" {
     type = string
 }
